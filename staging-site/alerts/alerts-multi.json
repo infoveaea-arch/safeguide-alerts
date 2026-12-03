@@ -43,7 +43,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2509",
@@ -87,7 +87,46 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
+    },
+    {
+      "id": "tk-2504",
+      "location": {
+        "region": "New South Wales",
+        "state_code": "NSW",
+        "country": "AU",
+        "city": null
+      },
+      "date_iso": "2026-11-20",
+      "date_human": "20 November 2026",
+      "severity": "caution",
+      "title": "Vape liquids containing a strong sedative \u201cetomidate\u201d have been found in NSW",
+      "summary": "Vape liquids containing a strong sedative \u201cetomidate\u201d have been found in NSW",
+      "substances": [
+        {
+          "name": "Depressants",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Etomidate",
+          "type": "reported",
+          "confidence": "reported"
+        }
+      ],
+      "source": {
+        "name": "The Know (via NSW Health)",
+        "url": "https://theknow.org.au/alerts_warnings/vape-liquids-containing-a-strong-sedative-etomidate-have-been-found-in-nsw/",
+        "type": "aggregator",
+        "original_url": "https://www.health.nsw.gov.au/aod/public-drug-alerts/Pages/etomidate-vapes-nov26.aspx"
+      },
+      "pdf_url": null,
+      "scope": "local",
+      "states": [],
+      "alert_types": [
+        "public-drug-warning"
+      ],
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2506",
@@ -141,46 +180,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
-    },
-    {
-      "id": "tk-2504",
-      "location": {
-        "region": "New South Wales",
-        "state_code": "NSW",
-        "country": "AU",
-        "city": null
-      },
-      "date_iso": "2026-11-20",
-      "date_human": "20 November 2026",
-      "severity": "caution",
-      "title": "Vape liquids containing a strong sedative \u201cetomidate\u201d have been found in NSW",
-      "summary": "Vape liquids containing a strong sedative \u201cetomidate\u201d have been found in NSW",
-      "substances": [
-        {
-          "name": "Depressants",
-          "type": "reported",
-          "confidence": "reported"
-        },
-        {
-          "name": "Etomidate",
-          "type": "reported",
-          "confidence": "reported"
-        }
-      ],
-      "source": {
-        "name": "The Know (via NSW Health)",
-        "url": "https://theknow.org.au/alerts_warnings/vape-liquids-containing-a-strong-sedative-etomidate-have-been-found-in-nsw/",
-        "type": "aggregator",
-        "original_url": "https://www.health.nsw.gov.au/aod/public-drug-alerts/Pages/etomidate-vapes-nov26.aspx"
-      },
-      "pdf_url": null,
-      "scope": "local",
-      "states": [],
-      "alert_types": [
-        "public-drug-warning"
-      ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2499",
@@ -230,7 +230,7 @@
         "drug-notification",
         "urg"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2490",
@@ -280,7 +280,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2493",
@@ -320,7 +320,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2487",
@@ -370,7 +370,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2470",
@@ -409,7 +409,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2465",
@@ -454,7 +454,7 @@
         "drug-notification",
         "urg"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2454",
@@ -493,7 +493,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2445",
@@ -543,7 +543,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2440",
@@ -582,7 +582,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2429",
@@ -627,7 +627,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2425",
@@ -677,7 +677,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2422",
@@ -727,7 +727,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2417",
@@ -762,7 +762,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2411",
@@ -807,7 +807,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2406",
@@ -852,7 +852,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2403",
@@ -897,7 +897,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2393",
@@ -942,7 +942,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2382",
@@ -996,46 +996,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
-    },
-    {
-      "id": "tk-2367",
-      "location": {
-        "region": "Victoria",
-        "state_code": "VIC",
-        "country": "AU",
-        "city": null
-      },
-      "date_iso": "2026-06-23",
-      "date_human": "23 June 2026",
-      "severity": "caution",
-      "title": "Vape containing potent sedative \u2018etomidate\u2019 sold in Melbourne",
-      "summary": "Vape containing potent sedative \u2018etomidate\u2019 sold in Melbourne",
-      "substances": [
-        {
-          "name": "Depressants",
-          "type": "reported",
-          "confidence": "reported"
-        },
-        {
-          "name": "Etomidate",
-          "type": "reported",
-          "confidence": "reported"
-        }
-      ],
-      "source": {
-        "name": "The Know (via Victorian Department of Health)",
-        "url": "https://theknow.org.au/alerts_warnings/vape-containing-potent-sedative-etomidate-sold-in-melbourne/",
-        "type": "aggregator",
-        "original_url": "https://www.health.vic.gov.au/drug-alerts/vape-containing-potent-sedative-etomidate-sold-in-melbourne"
-      },
-      "pdf_url": null,
-      "scope": "local",
-      "states": [],
-      "alert_types": [
-        "drug-advisory"
-      ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2370",
@@ -1080,7 +1041,46 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
+    },
+    {
+      "id": "tk-2367",
+      "location": {
+        "region": "Victoria",
+        "state_code": "VIC",
+        "country": "AU",
+        "city": null
+      },
+      "date_iso": "2026-06-23",
+      "date_human": "23 June 2026",
+      "severity": "caution",
+      "title": "Vape containing potent sedative \u2018etomidate\u2019 sold in Melbourne",
+      "summary": "Vape containing potent sedative \u2018etomidate\u2019 sold in Melbourne",
+      "substances": [
+        {
+          "name": "Depressants",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Etomidate",
+          "type": "reported",
+          "confidence": "reported"
+        }
+      ],
+      "source": {
+        "name": "The Know (via Victorian Department of Health)",
+        "url": "https://theknow.org.au/alerts_warnings/vape-containing-potent-sedative-etomidate-sold-in-melbourne/",
+        "type": "aggregator",
+        "original_url": "https://www.health.vic.gov.au/drug-alerts/vape-containing-potent-sedative-etomidate-sold-in-melbourne"
+      },
+      "pdf_url": null,
+      "scope": "local",
+      "states": [],
+      "alert_types": [
+        "drug-advisory"
+      ],
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2356",
@@ -1115,7 +1115,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2349",
@@ -1170,7 +1170,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2346",
@@ -1219,7 +1219,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2343",
@@ -1264,7 +1264,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2338",
@@ -1309,7 +1309,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2334",
@@ -1349,7 +1349,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2328",
@@ -1394,7 +1394,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2320",
@@ -1434,7 +1434,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2307",
@@ -1479,7 +1479,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2302",
@@ -1524,7 +1524,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2299",
@@ -1568,7 +1568,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2290",
@@ -1608,7 +1608,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2287",
@@ -1653,7 +1653,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2276",
@@ -1703,7 +1703,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-2269",
@@ -1753,7 +1753,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-1944",
@@ -1792,7 +1792,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-1905",
@@ -1831,7 +1831,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-1699",
@@ -1870,7 +1870,7 @@
       "alert_types": [
         "drug-warning"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-1153",
@@ -1914,7 +1914,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     },
     {
       "id": "tk-1024",
@@ -1958,11 +1958,11 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-02T05:07:42+00:00"
+      "last_updated": "2026-12-03T09:32:02+00:00"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-02T05:07:42.252728Z",
+    "generated_at": "2026-12-03T09:32:02.507690Z",
     "total_alerts": 44,
     "by_location": {
       "VIC": 20,
