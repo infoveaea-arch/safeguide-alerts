@@ -1,9 +1,18 @@
 {
   "source": "https://www.vicpilltesting.org.au/drug-notifications",
   "source_name": "Victorian Pill Testing Service (VPTS)",
-  "generated_at": "2026-11-27T04:15:34+00:00",
-  "count": 37,
+  "generated_at": "2026-12-04T11:03:03+00:00",
+  "count": 38,
   "alerts": [
+    {
+      "date_iso": "2026-12-03",
+      "date_human": "3 December 2026",
+      "severity": "general",
+      "title": "General Bromaz in MDMA",
+      "summary": "Bromazolam detected in a sample expected to be MDMA No MDMA was detected 3 December 2026 What do we know about Bromazolam? Bromazolam is a novel benzodiazepine with strong sedative effects.",
+      "pdf_url": "https://www.vicpilltesting.org.au/s/041226-General-Notification-Bromaz-in-MDMA.pdf",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/68246f9efe435317efa3188a/6544af0a-fbd0-482a-9817-c043fd3ee08d/Screenshot+2026-12-03+165531.png"
+    },
     {
       "date_iso": "2026-11-27",
       "date_human": "27 November 2026",
