@@ -1,6 +1,60 @@
 {
   "alerts": [
     {
+      "id": "tk-2530",
+      "location": {
+        "region": "Victoria",
+        "state_code": "VIC",
+        "country": "AU",
+        "city": null
+      },
+      "date_iso": "2026-12-12",
+      "date_human": "12 December 2026",
+      "severity": "caution",
+      "title": "Heroin is still being found in cocaine and methamphetamine products across Victoria",
+      "summary": "Heroin is still being found in cocaine and methamphetamine products across Victoria",
+      "substances": [
+        {
+          "name": "Amphetamines",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Cocaine",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Heroin",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Opioids",
+          "type": "reported",
+          "confidence": "reported"
+        },
+        {
+          "name": "Stimulants",
+          "type": "reported",
+          "confidence": "reported"
+        }
+      ],
+      "source": {
+        "name": "The Know (via Victorian Department of Health)",
+        "url": "https://theknow.org.au/alerts_warnings/heroin-is-still-being-found-in-cocaine-and-methamphetamine-products-across-victoria/",
+        "type": "aggregator",
+        "original_url": "https://www.health.vic.gov.au/drug-alerts/heroin-still-being-found-in-cocaine-and-methamphetamine-products-across-victoria"
+      },
+      "pdf_url": null,
+      "scope": "local",
+      "states": [],
+      "alert_types": [
+        "drug-advisory"
+      ],
+      "last_updated": "2026-12-12T00:55:17+00:00"
+    },
+    {
       "id": "tk-2527",
       "location": {
         "region": "Australian Capital Territory",
@@ -43,7 +97,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2523",
@@ -93,7 +147,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2516",
@@ -138,7 +192,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2509",
@@ -182,7 +236,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2506",
@@ -236,7 +290,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2504",
@@ -275,7 +329,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2543",
@@ -324,7 +378,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2499",
@@ -374,7 +428,7 @@
         "drug-notification",
         "urg"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2493",
@@ -414,7 +468,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2490",
@@ -464,7 +518,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2487",
@@ -514,7 +568,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2470",
@@ -553,7 +607,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2465",
@@ -598,7 +652,7 @@
         "drug-notification",
         "urg"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2454",
@@ -637,7 +691,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2445",
@@ -687,7 +741,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2440",
@@ -726,7 +780,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2429",
@@ -771,7 +825,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2425",
@@ -821,7 +875,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2422",
@@ -871,7 +925,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2417",
@@ -906,7 +960,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2411",
@@ -951,7 +1005,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2406",
@@ -996,7 +1050,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2403",
@@ -1041,7 +1095,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2393",
@@ -1086,7 +1140,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2382",
@@ -1140,7 +1194,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2370",
@@ -1185,7 +1239,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2367",
@@ -1224,7 +1278,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2356",
@@ -1259,7 +1313,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2349",
@@ -1314,7 +1368,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2346",
@@ -1363,7 +1417,7 @@
       "alert_types": [
         "drug-advisory"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2343",
@@ -1408,7 +1462,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2338",
@@ -1453,7 +1507,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2334",
@@ -1493,7 +1547,7 @@
         "drug-notification",
         "gen-drug-notifcation"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2328",
@@ -1538,7 +1592,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2320",
@@ -1578,7 +1632,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2307",
@@ -1623,7 +1677,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2302",
@@ -1668,7 +1722,7 @@
         "community-notice",
         "red-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2299",
@@ -1712,7 +1766,7 @@
       "alert_types": [
         "public-drug-warning"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-2290",
@@ -1752,7 +1806,7 @@
         "community-notice",
         "yellow-community-notice"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-1944",
@@ -1791,7 +1845,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-1905",
@@ -1830,7 +1884,7 @@
       "alert_types": [
         "public-health-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-1699",
@@ -1869,7 +1923,7 @@
       "alert_types": [
         "drug-warning"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-1153",
@@ -1913,7 +1967,7 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     },
     {
       "id": "tk-1024",
@@ -1957,15 +2011,15 @@
       "alert_types": [
         "drug-alert"
       ],
-      "last_updated": "2026-12-11T00:48:38+00:00"
+      "last_updated": "2026-12-12T00:55:17+00:00"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-11T00:48:38.292703Z",
-    "total_alerts": 44,
+    "generated_at": "2026-12-12T00:55:17.239043Z",
+    "total_alerts": 45,
     "by_location": {
+      "VIC": 22,
       "ACT": 13,
-      "VIC": 21,
       "NSW": 4,
       "TAS": 1,
       "QLD": 2,
@@ -1973,7 +2027,7 @@
       "SA": 2
     },
     "by_severity": {
-      "caution": 21,
+      "caution": 22,
       "general": 19,
       "urgent": 4
     },
